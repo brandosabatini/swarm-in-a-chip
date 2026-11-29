@@ -1,5 +1,7 @@
 # Swarm-in-a-Chip
 
+![Swarm-in-a-Chip: a distributed computing laboratory on a single Arduino](docs/images/cover.png)
+
 A tiny server cluster with feelings, running inside one Arduino UNO R4 WiFi. No extra hardware.
 
 8 to 16 virtual servers live in the board's 32 KB of RAM. They elect a leader, need a majority to agree on who does which task, and each plays a game-theory strategy (tit-for-tat, greedy or always-help). How the others treat them sets their mood: trusting, suspicious, greedy, angry or relieved. You see every node as a small face on the 12x8 LED matrix, and a web page served over WiFi lets you kill nodes, split the network or add delays, then watch the charts.
