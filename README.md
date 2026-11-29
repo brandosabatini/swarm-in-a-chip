@@ -38,4 +38,6 @@ pio device monitor
 
 ## License
 
-MIT, see [LICENSE](LICENSE).
+Copyright (C) 2026 Brando Sabatini
+
+This project is free software, released under the GNU General Public License v3.0 (GPL-3.0). You can use, change and share it, but anything you distribute that is based on it must also be released under GPL-3.0 with its source code. See [LICENSE](LICENSE) for the full text.
